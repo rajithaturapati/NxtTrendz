@@ -1,0 +1,42 @@
+/* Write your CSS here */
+
+
+ .cart-summary {
+  border: 1px solid #d7dfe9;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  align-self: flex-end;
+  width: 100%;
+  max-width: 350px;
+}
+
+.order-total {
+  color: #171f46;
+  font-size: 18px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.total-price {
+  color: #0b69ff;
+  font-weight: 700;
+}
+
+.total-items {
+  color: #616e7c;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.checkout-btn {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
